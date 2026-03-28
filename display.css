@@ -1,0 +1,156 @@
+      .name-bar,
+      .email-bar {
+        display: block;
+        margin-top: 5px;
+      }
+
+      .main-text {
+        width: 200px;
+        display: inline-block;
+        vertical-align: middle;
+      }
+
+      .google-logo {
+        width: 200px;
+      }
+      .google-search {
+        border: none;
+        box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.3);
+        border-radius: 20px;
+        width: 300px;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        padding-left: 8px;
+        padding-right: 20px;
+      }
+      .name-bar1 {
+        display: inline-block;
+        width: 100px;
+        padding-left: 10px;
+        padding-bottom: 7px;
+        padding-top: 7px;
+        border: solid;
+        border-color: gray;
+        border-radius: 5px;
+        border-width: 0.1px;
+        margin-bottom: 8px;
+        margin-top: 100px;
+        display: block;
+      }
+      .lastname-bar {
+        display: inline-block;
+        width: 100px;
+        padding-left: 10px;
+        padding-bottom: 7px;
+        padding-top: 7px;
+        border: solid;
+        border-color: gray;
+        border-radius: 5px;
+        border-width: 0.1px;
+        margin-bottom: 0px;
+      }
+      .email-input {
+        display: inline-block;
+        width: 220px;
+        padding-left: 10px;
+        padding-bottom: 7px;
+        padding-top: 7px;
+        border: solid;
+        border-color: gray;
+        border-radius: 5px;
+        border-width: 0.1px;
+        margin-bottom: 0;
+        margin-top: 0px;
+      }
+      .sign-up {
+        border: none;
+        border-radius: 5px;
+        background-color: rgb(56, 122, 180);
+        color: white;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-right: 100px;
+        padding-left: 100px;
+        margin-bottom: 200px;
+        cursor: pointer;
+      }
+      .header {
+        font-family: Arial;
+        font-weight: bold;
+        font-size: 30px;
+        margin-bottom: 18px;
+      }
+      .location-bar {
+        background-color: rgb(232, 225, 225);
+        display: block;
+        border: none;
+        margin-bottom: 5px;
+        padding-left: 15px;
+        padding-right: 150px;
+        padding-bottom: 10px;
+        padding-top: 10px;
+        font-family: Arial;
+        margin-top: 0px;
+      }
+      .destination-bar {
+        background-color: rgb(232, 225, 225);
+        display: block;
+        border: none;
+        margin-bottom: 25px;
+        padding-left: 15px;
+        padding-right: 150px;
+        padding-bottom: 10px;
+        padding-top: 10px;
+        font-family: Arial;
+      }
+      .request-button {
+        background-color: black;
+        border: none;
+        margin-top: 0px;
+        color: white;
+        font-family: Arial;
+        font-size: 11px;
+        padding-top: 9px;
+        padding-bottom: 9px;
+        padding-left: 14px;
+        padding-right: 14px;
+        margin-right: 9px;
+        cursor: pointer;
+      }
+      .schedule-button {
+        background-color: rgb(232, 225, 225);
+        border: none;
+        margin-top: 0px;
+        color: black;
+        font-family: Arial;
+        font-size: 11px;
+        padding-top: 9px;
+        padding-bottom: 9px;
+        padding-left: 18px;
+        padding-right: 18px;
+        margin-right: 9px;
+        cursor: pointer;
+      }
+      .google {
+        text-align: center;
+      }
+      .search-button {
+       background-color: rgb(227, 219, 219);
+        border: none;
+        padding-top: 8px;
+        padding-bottom: 8px;
+        padding-left: 15px;
+        padding-right: 15px;
+        margin-right: 8px;
+        cursor: pointer;
+      }
+      .lucky-button {
+        background-color: rgb(227, 219, 219);
+        border: none;
+        padding-top: 8px;
+        padding-bottom: 8px;
+        padding-left: 15px;
+        padding-right: 15px;
+        margin-right: 8px;
+        cursor: pointer;
+      }

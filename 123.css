@@ -1,0 +1,47 @@
+.one-button {
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-right: 9px;
+    transition: padding-left 0.20s, padding-right 0.20s;
+}
+.one-button:hover {
+  padding-left: 19px;
+  padding-right: 19px;
+}
+.two-button {
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-right: 9px;
+    transition: padding-left 0.20s, padding-right 0.20s;
+}
+.two-button:hover {
+   padding-left: 19px;
+   padding-right: 19px;
+}
+.three-button {
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    transition: padding-left 0.20s, padding-right 0.20s;
+}
+.three-button:hover {
+   padding-left: 19px;
+   padding-right: 19px;
+}

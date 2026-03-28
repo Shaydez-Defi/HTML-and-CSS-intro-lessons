@@ -1,0 +1,95 @@
+      .thumbnail {
+        width: 20px;
+        border-radius: 8px;
+      }
+      .thumb-nail {
+        width: 200px;
+        height: 200px;
+        contain: center;
+      }
+      .thumb-nails {
+        border-radius: 200px;
+        width: 200px;
+      }
+      .search-bar {
+        border: 1px;
+        border-style: solid;
+        border-radius: 8px;
+        border-color: gray;
+        width: 150px;
+        height: 30px;
+        padding-left: 10px;
+        font-weight: bold;
+        font-family: Arial;
+      }
+      .google-search {
+        border: none;
+        width: 350px;
+        height: 25px;
+        padding-left: 10px;
+        padding-top: 3px;
+        padding-bottom: 3px;
+        font-weight: bold;
+        font-family: Arial;
+        font-size: 12px;
+        box-shadow: 0px 0px 7px rgba(0 ,0, 0, 0.3);
+        border-radius: 20px;
+      }
+      .email {
+        font-size: 13px;
+        color: rgb(131, 129, 129);
+        margin-bottom: 0px;
+        font-family: Arial;
+      }
+      .email-bar {
+        margin-top: 3px;
+        width: 230px;
+        border-style: solid;
+        border-color: grey;
+        border-width: 2px;
+        border-radius: 3px;
+      }
+      .policy {
+        font-size: 10px;
+        color: rgb(131, 129, 129);
+        margin-bottom: 12px; 
+        margin-left: 2px;
+        font-family: Arial;
+      }
+      .agree-button {
+        font-family: Arial;
+        border: none;
+        border-radius: 20px;
+        background-color: rgb(22, 109, 185);
+        color: white;
+        padding-left: 80px;
+        padding-right: 80px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        cursor: pointer;
+        margin-bottom: 100px;
+      }
+      .pfp {
+        width: 50px;
+        border-radius: 200px;
+        vertical-align: middle;
+        margin-right: 5px;
+      }
+      .tweet {
+        vertical-align: middle;
+        font-family: Arial;
+        font-size: 15px;
+        color: gray;
+      }
+      .tweet-button {
+        vertical-align: middle;
+        padding-bottom: 5px;
+        padding-top: 5px;
+        padding-left: 10px;
+        padding-right: 10px;
+        border-radius: 20px;
+        border: none;
+        background-color: rgb(62, 126, 228);
+        color: white;
+        margin-left: 100px;
+      }

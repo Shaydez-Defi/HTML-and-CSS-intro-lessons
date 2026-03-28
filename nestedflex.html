@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      .container {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+      }
+      .row1 {
+        margin-top: 10px;
+      }
+      .div2 {
+        background-color: lightpink;
+        width: 200px;
+        height: 75px;
+      }
+      .row2 {
+        display: flex;
+        flex-direction: row;
+        color: white;
+        background-color: black;
+        width: 35px;
+      }
+      .div-inner {
+        display: flex;
+        justify-content: space-between;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div></div>
+      
+      <div class="div2">
+        <div class="row1">
+        row 1
+        </div>
+        <div class="div-inner">
+          <div class="row2">row2</div>
+          <div class="row2">row2</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

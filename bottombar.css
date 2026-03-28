@@ -1,0 +1,20 @@
+.bottom-bar {
+  position: fixed;
+  background-color: rgb(2, 1, 18);
+  display: flex;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.bottom-bar .home-pic {
+  width: 20px;
+}
+
+.bottom-bar .explore-pic {
+  width: 20px;
+}
+
+.bottom-bar .div {
+  width: 20px;
+}

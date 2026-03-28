@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      .overlay {
+    position: fixed;
+    display: flex;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.8);
+    align-items: center;
+    justify-content: center;
+    }
+
+    .container {
+      background-color: white;
+      font-family: Arial;
+      border-radius: 5px;
+      width: 300px;
+      padding-bottom: 13px;
+      padding-top: 13px;
+      padding-left: 13px;
+    }
+
+    .title {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .description {
+      font-size: 12px;
+      margin-bottom: 7px;
+    }
+
+    .close-button {
+      cursor: pointer;
+    }
+    </style>
+  </head>
+  <body>
+    <div style="background-color: green;
+    color: white;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    right: 0;">
+      right sidebar
+    </div>
+
+    <div class="overlay">
+      <div class="container">
+        <div class="title">Modal Title</div>
+        <div class="description">This is a modal</div>
+        <button class="close-button">Close</button>
+      </div>
+    </div>
+  </body>
+</html>
